@@ -14,8 +14,8 @@ A transparent computational imaging research record on corneal confocal microsco
 
 - **Spline-Based Tortuosity (`tortuosity_rotation/src/metrics.py`):** Skeletonized branches (`>= 20 px`) are fit with cubic B-splines (`s = 4.0 * N`), evaluating `arc_chord_ratio`, `mean_abs_curvature` ($|\kappa|$), and Gaussian-smoothed `turning_angle_per_length`. Reliability is measured via two-way random-effects `ICC(2,1)` with 1,000-iteration subject-cluster bootstrap (`88` unique `(Set ID, Subject ID)` participants).
 - **Neighbour-Orientation Coherence (`coherence_gate/PREREG.md`):** For eligible skeleton sample $p$ and $K$ nearest distinct other components within radius $r$:
-  $$C_r(p) = \frac{\left|\sum_{q \in N_K(p)} w_q e^{2i(\theta_q - \theta_p)}\right|}{\sum_{q \in N_K(p)} w_q}, \qquad dC_r = C_r(\text{image}) - \mathbb{E}_{\text{null}}[C_r]$$
-  where the null model applies 200 independent random component rotations $\phi \sim U[0, 2\pi)$ and toroidal translations per image.
+  $$C_r(p) = \frac{\left|\sum_{q \in N_K(p)} w_q e^{2i(\theta_q - \theta_p)}\right|}{\sum_{q \in N_K(p)} w_q} = \frac{\left|e^{-2i\theta_p}\sum_{q \in N_K(p)} w_q e^{2i\theta_q}\right|}{\sum_{q \in N_K(p)} w_q} = \frac{\left|\sum_{q \in N_K(p)} w_q e^{2i\theta_q}\right|}{\sum_{q \in N_K(p)} w_q}, \qquad dC_r = C_r(\text{image}) - \mathbb{E}_{\text{null}}[C_r]$$
+  **Mathematical audit note:** Because $|e^{-2i\theta_p}| = 1$, the central orientation $\theta_p$ cancels in the magnitude. Thus $C_r(p)$ measures **neighbour-orientation concentration** (resultant length of the neighbours themselves), **not** alignment with the central orientation $\theta_p$ (which is captured by the secondary alignment metric $A_r(p) = \operatorname{Re}(\sum w_q e^{2i(\theta_q - \theta_p)}) / \sum w_q$).
 
 ## Results & Rotation Stability
 
@@ -26,10 +26,10 @@ A transparent computational imaging research record on corneal confocal microsco
 | `mean_abs_curvature` | **`0.978`** | `[0.970, 0.982]` | **`0.181`** |
 | `turning_angle_per_length` | **`0.975`** | `[0.967, 0.979]` | **`0.174`** |
 
-- **Finding:** Spline curvature and turning-angle per length are rotation-stable across `0°–270°`, whereas `arc_chord_ratio` is unstable on near-loop U-shaped segments (`tortuosity_rotation/REPORT.md`).
+- **Finding:** Spline curvature and turning-angle per length are rotation-stable across `0°–270°`, whereas `arc_chord_ratio` is unstable on near-loop U-shaped segments (`tortuosity_rotation/REPORT.md`). **Caveat:** Rotation stability measures numerical/geometric consistency under image rotation; it does **not** establish biological or clinical validity.
 
 ### 2. Preregistered `C_r` Coherence Gate (`NOT SUPPORTED` — Stopped at Step 4 Gate)
-- Pre-registered in `coherence_gate/PREREG.md` (`sha256: dc2727b749098e6dc0df49774202c7350efee0a7daaeaf986344b5d1b1e1dfd9`) before computing $C_r$ on real data.
+- Pre-registered in `coherence_gate/PREREG.md` (`sha256: dc2727b749098e6dc0df49774202c7350efee0a7daaeaf986344b5d1b1e1dfd9`) before computing $C_r$ on real data. **Provenance caveat:** `prereg_sha256.txt` proves file identity, **not** an independent external historical timestamp (only local git commit timestamps exist).
 - **Independent Verification (`Step 3`):** `C_obs` and `coverage` matched an independent implementation to `< 3e-15`.
 - **Gate Result (`r=40, K=3, dC` — `coherence_gate/results/gate.json`):**
   - `ICC(1,1) = 0.0052` (95% CI `[-0.1829, 0.2451]`, threshold `>= 0.50`) -> **FAIL**
