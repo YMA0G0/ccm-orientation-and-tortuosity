@@ -1,0 +1,31 @@
+{
+  "primary_setting": {
+    "r": 40,
+    "K": 3,
+    "metric": "dC"
+  },
+  "thresholds": {
+    "icc_min": 0.5,
+    "abs_spearman_ld_max": 0.7,
+    "median_coverage_min": 0.5
+  },
+  "values": {
+    "icc": 0.005192140445499771,
+    "icc_ci_low": -0.1829381263202949,
+    "icc_ci_high": 0.2451042764741926,
+    "rho_ld_image": 0.15355794150314697,
+    "abs_rho_ld_image": 0.15355794150314697,
+    "rho_ld_subject": 0.3101343101343101,
+    "abs_rho_ld_subject": 0.3101343101343101,
+    "coverage_median": 0.0,
+    "n_images_valid": 74,
+    "subj_n_ge2": 16
+  },
+  "checks": {
+    "icc_ge_0_5": false,
+    "abs_rho_ld_image_lt_0_7": true,
+    "abs_rho_ld_subject_lt_0_7": true,
+    "median_coverage_ge_0_5": false
+  },
+  "pass": false
+}

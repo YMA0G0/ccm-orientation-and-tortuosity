@@ -1,0 +1,406 @@
+{
+ "files": {
+  "annotations": {
+   "n_files": 410,
+   "extensions": {
+    ".png": 410
+   },
+   "n_not_SPPII_pattern": 0
+  },
+  "images": {
+   "n_files": 410,
+   "extensions": {
+    ".png": 410
+   },
+   "n_not_SPPII_pattern": 0
+  },
+  "re-annotations": {
+   "n_files": 20,
+   "extensions": {
+    ".png": 20
+   },
+   "n_not_SPPII_pattern": 0
+  },
+  "dataset_dir_top_level_entries": [
+   "annotations",
+   "data.xlsx",
+   "images",
+   "re-annotations"
+  ]
+ },
+ "zip": {
+  "exists": true,
+  "n_files": 841,
+  "files_per_subdir": {
+   "annotations": 410,
+   "(top-level file)": 1,
+   "images": 410,
+   "re-annotations": 20
+  },
+  "top_level_files": [
+   "Dataset/data.xlsx"
+  ],
+  "crc_test_first_bad_member": null,
+  "filename_sets_identical_to_extracted_dir": {
+   "annotations": true,
+   "images": true,
+   "re-annotations": true
+  },
+  "licence_like_members": [],
+  "data_xlsx_identical_to_extracted": true
+ },
+ "xlsx": {
+  "sheets": [
+   "Subjects",
+   "Images"
+  ],
+  "reader_check": {
+   "Subjects": {
+    "shape": [
+     88,
+     27
+    ],
+    "same_shape_and_columns_as_ref_reader": true,
+    "n_cells_differing_from_ref_reader": 375,
+    "differing_cells_per_column": {
+     "PBG": 26,
+     "HBA1C": 27,
+     "C-Peptide": 27,
+     "RBC": 27,
+     "Hb": 27,
+     "AST": 27,
+     "ALT": 27,
+     "CRE": 27,
+     "TC": 27,
+     "TG": 27,
+     "HDL": 27,
+     "LDL": 27,
+     "Folic Acid": 25,
+     "VB12": 27
+    },
+    "key_or_label_columns_affected": []
+   },
+   "Images": {
+    "shape": [
+     410,
+     29
+    ],
+    "same_shape_and_columns_as_ref_reader": true,
+    "n_cells_differing_from_ref_reader": 1668,
+    "differing_cells_per_column": {
+     "PBG": 120,
+     "HBA1C": 120,
+     "C-Peptide": 120,
+     "RBC": 120,
+     "Hb": 120,
+     "AST": 120,
+     "ALT": 120,
+     "CRE": 120,
+     "TC": 120,
+     "TG": 120,
+     "HDL": 120,
+     "LDL": 120,
+     "Folic Acid": 108,
+     "VB12": 120
+    },
+    "key_or_label_columns_affected": []
+   }
+  },
+  "columns": {
+   "Subjects": [
+    "ID",
+    "Set ID",
+    "Subject ID",
+    "Gender",
+    "Age",
+    "Healthy",
+    "Course",
+    "Height",
+    "Weight",
+    "SBP",
+    "DBP",
+    "FBG",
+    "PBG",
+    "HBA1C",
+    "C-Peptide",
+    "RBC",
+    "Hb",
+    "AST",
+    "ALT",
+    "CRE",
+    "TC",
+    "TG",
+    "HDL",
+    "LDL",
+    "UACR",
+    "Folic Acid",
+    "VB12"
+   ],
+   "Images": [
+    "ID",
+    "Filename",
+    "Set ID",
+    "Subject ID",
+    "Image ID",
+    "Gender",
+    "Age",
+    "Healthy",
+    "Course",
+    "Height",
+    "Weight",
+    "SBP",
+    "DBP",
+    "FBG",
+    "PBG",
+    "HBA1C",
+    "C-Peptide",
+    "RBC",
+    "Hb",
+    "AST",
+    "ALT",
+    "CRE",
+    "TC",
+    "TG",
+    "HDL",
+    "LDL",
+    "UACR",
+    "Folic Acid",
+    "VB12"
+   ]
+  }
+ },
+ "filename_matching": {
+  "n_sheet_rows": 410,
+  "n_duplicate_filenames_in_sheet": 0,
+  "images_and_annotations_identical_sets": true,
+  "n_images_without_annotation": 0,
+  "n_annotations_without_image": 0,
+  "n_sheet_filenames_missing_from_images": 0,
+  "n_sheet_filenames_missing_from_annotations": 0,
+  "n_image_files_not_in_sheet": 0,
+  "n_annotation_files_not_in_sheet": 0,
+  "n_filename_code_vs_ID_column_mismatches": {
+   "unparseable": 0,
+   "set": 0,
+   "subject": 0,
+   "image": 0
+  },
+  "n_duplicate_(set,subject,image)_in_sheet": 0
+ },
+ "image_stats": {
+  "annotations": {
+   "size_mode": {
+    "384x384 L": 410
+   },
+   "value_sets": {
+    "[0, 255]": 410
+   },
+   "n_all_zero": 0
+  },
+  "re-annotations": {
+   "size_mode": {
+    "384x384 L": 20
+   },
+   "value_sets": {
+    "[0, 255]": 20
+   },
+   "n_all_zero": 0
+  },
+  "images": {
+   "size_mode": {
+    "384x384 RGB": 410
+   },
+   "min_value": 0,
+   "max_value": 255,
+   "channels": {
+    "3": 410
+   }
+  },
+  "n_image_annotation_size_mismatch": 0
+ },
+ "subjects": {
+  "n_rows_Subjects_sheet": 88,
+  "n_unique_subject_keys_Subjects_sheet": 88,
+  "n_duplicate_keys_Subjects_sheet": 0,
+  "n_unique_subject_keys_Images_sheet": 88,
+  "n_Images_keys_not_in_Subjects": 0,
+  "n_Subjects_keys_without_images": 0,
+  "n_unique_Subject_ID_values_ignoring_Set": 54,
+  "n_Subject_ID_values_shared_by_both_Sets": 34,
+  "subjects_per_set": {
+   "1": 34,
+   "2": 54
+  },
+  "images_per_set": {
+   "1": 210,
+   "2": 200
+  }
+ },
+ "images_per_subject": {
+  "overall": {
+   "n": 88,
+   "min": 1,
+   "median": 4.0,
+   "max": 15,
+   "mean": 4.659,
+   "histogram": {
+    "1": 15,
+    "2": 17,
+    "3": 6,
+    "4": 11,
+    "5": 9,
+    "6": 6,
+    "7": 6,
+    "8": 7,
+    "9": 4,
+    "10": 2,
+    "11": 2,
+    "12": 1,
+    "15": 2
+   }
+  },
+  "set_1": {
+   "n": 34,
+   "min": 1,
+   "median": 6.0,
+   "max": 15,
+   "mean": 6.176,
+   "histogram": {
+    "1": 1,
+    "2": 4,
+    "3": 1,
+    "4": 4,
+    "5": 5,
+    "6": 4,
+    "7": 5,
+    "8": 4,
+    "9": 2,
+    "10": 1,
+    "11": 1,
+    "12": 1,
+    "15": 1
+   }
+  },
+  "set_2": {
+   "n": 54,
+   "min": 1,
+   "median": 2.5,
+   "max": 15,
+   "mean": 3.704,
+   "histogram": {
+    "1": 14,
+    "2": 13,
+    "3": 5,
+    "4": 7,
+    "5": 4,
+    "6": 2,
+    "7": 1,
+    "8": 3,
+    "9": 2,
+    "10": 1,
+    "11": 1,
+    "15": 1
+   }
+  },
+  "n_subjects_with_noncontiguous_image_ids": 0
+ },
+ "label": {
+  "column": "Healthy",
+  "distinct_values_Subjects_sheet": {
+   "0": 27,
+   "1": 61
+  },
+  "distinct_values_Images_sheet": {
+   "0": 80,
+   "1": 330
+  },
+  "n_missing_Subjects_sheet": 0,
+  "documented_coding": "Subject diagnosis information (1 = healthy, 0 = diabetic)",
+  "documentation_source": "Zenodo record 18779434 description, via Zenodo REST API (live, cached to results/)",
+  "group_level_plausibility_by_value": {
+   "0": {
+    "n_subjects": 27,
+    "Course_n_nonmissing": 27,
+    "Course_n_gt0": 26,
+    "HBA1C_n_nonmissing": 27,
+    "HBA1C_median": 8.8,
+    "FBG_median": 6.7
+   },
+   "1": {
+    "n_subjects": 61,
+    "Course_n_nonmissing": 61,
+    "Course_n_gt0": 0,
+    "HBA1C_n_nonmissing": 26,
+    "HBA1C_median": 5.68,
+    "FBG_median": 4.5
+   }
+  },
+  "meaning": {
+   "1": "healthy",
+   "0": "diabetic"
+  },
+  "coding_confirmed": true,
+  "subjects_per_set_x_status": {
+   "set_1": {
+    "diabetic": 0,
+    "healthy": 34
+   },
+   "set_2": {
+    "diabetic": 27,
+    "healthy": 27
+   }
+  },
+  "images_per_set_x_status": {
+   "set_1": {
+    "diabetic": 0,
+    "healthy": 210
+   },
+   "set_2": {
+    "diabetic": 80,
+    "healthy": 120
+   }
+  },
+  "n_subjects_label_inconsistent_between_sheets": 0,
+  "n_subjects_with_multiple_label_values_in_Images_sheet": 0,
+  "prereg_step5_rule": {
+   "set": 2,
+   "min_subjects_per_group": 20,
+   "group_counts": {
+    "diabetic": 27,
+    "healthy": 27
+   },
+   "each_group_ge_min": true,
+   "step5_mode": "inferential"
+  }
+ },
+ "re_annotations": {
+  "n_files": 20,
+  "per_set": {
+   "set_1": 10,
+   "set_2": 10
+  },
+  "n_with_matching_annotation": 20,
+  "n_without_matching_annotation": 0,
+  "n_in_Images_sheet": 20,
+  "n_distinct_subjects_covered": 6,
+  "n_same_size_as_annotation": 20,
+  "zenodo_documented_per_set": 10
+ },
+ "licence": {
+  "licence_files_in_dataset_dir": [],
+  "licence_files_next_to_dataset": [],
+  "licence_files_in_zip": [],
+  "zenodo_record": "18779434",
+  "zenodo_title": "An Annotated Corneal Confocal Microscopy Dataset for Nerve Segmentation and Clinical Characterization",
+  "zenodo_license_id": "cc-by-4.0",
+  "zenodo_source": "Zenodo REST API (live, cached to results/)",
+  "status": "CC-BY-4.0 confirmed from Zenodo record metadata (no licence file shipped with the local data)"
+ },
+ "anomalies": [
+  "src/xlsx_reader.py ignores cell references, so values after an empty cell shift left: sheet Subjects, 375 cells in columns ['PBG', 'HBA1C', 'C-Peptide', 'RBC', 'Hb', 'AST', 'ALT', 'CRE', 'TC', 'TG', 'HDL', 'LDL', 'Folic Acid', 'VB12'] differ from a reference-aware parse. Key/label columns affected: none (Filename/Set/Subject/Image ID/Healthy are safe; clinical lab columns from this reader must NOT be used). audit.py uses the reference-aware parse.",
+  "src/xlsx_reader.py ignores cell references, so values after an empty cell shift left: sheet Images, 1668 cells in columns ['PBG', 'HBA1C', 'C-Peptide', 'RBC', 'Hb', 'AST', 'ALT', 'CRE', 'TC', 'TG', 'HDL', 'LDL', 'Folic Acid', 'VB12'] differ from a reference-aware parse. Key/label columns affected: none (Filename/Set/Subject/Image ID/Healthy are safe; clinical lab columns from this reader must NOT be used). audit.py uses the reference-aware parse.",
+  "no licence/README file inside the dataset dir or zip; licence known only from Zenodo",
+  "34 Subject ID values occur in both Sets (expected; key must be (Set ID, Subject ID), not Subject ID alone)",
+  "Zenodo user guide says 'two folders and an Excel file' but a third folder 're-annotations' exists (it is described later in the same guide) - documentation nit"
+ ]
+}

@@ -1,0 +1,36 @@
+seed: 42
+
+data:
+  dataset_dir: "data/CCM-Seg/Dataset"
+  images_subdir: "images"
+  annotations_subdir: "annotations"
+  metadata_xlsx: "data.xlsx"
+  splits_json: "splits.json"
+
+model:
+  in_channels: 3
+  channels: 16
+  n_layers: 4
+  n_orientations: 8
+  s_points: [-6.0, -3.0, 0.0, 3.0, 6.0]
+  n_points: [-1.5, 0.0, 1.5]
+  kmax: 0.10
+  j_candidates: 7
+  use_checkpoint: true
+  unet_base_channels: 6
+
+training:
+  crop_size: 192
+  batch_size: 2
+  grad_accum_steps: 4
+  amp: true
+  lr: 2.0e-3
+  weight_decay: 1.0e-4
+  lambda_cldice: 0.5
+  epochs: 40
+  early_stop_patience: 10
+  seeds: [42, 43, 44]
+  checkpoints_dir: "checkpoints"
+
+outputs:
+  results_dir: "results"
